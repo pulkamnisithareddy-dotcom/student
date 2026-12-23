@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-telugu: "Noto Sans Telugu", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-hairline: #e4e7ec;
+  --color-ink: #0f172a;
+  --color-muted: #475569;
+
+  /* Requested module color tokens */
+  --color-mod-profile: #db2777;
+  --color-mod-profile-soft: #fdf2f8;
+  --color-mod-marks: #2563eb;
+  --color-mod-marks-soft: #eff6ff;
+  --color-mod-attendance: #b45309;
+  --color-mod-attendance-bar: #eab308;
+  --color-mod-attendance-soft: #fef9c3;
+  --color-mod-results: #dc2626;
+  --color-mod-results-soft: #fef2f2;
+  --color-mod-ai: #7c3aed;
+  --color-mod-ai-soft: #f5f3ff;
+  --color-mod-lab: #ea580c;
+  --color-mod-lab-soft: #fff7ed;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.telugu-text {
+  font-family: var(--font-telugu);
+  line-height: 1.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

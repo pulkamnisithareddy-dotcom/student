@@ -1,0 +1,6 @@
+{
+  "name": "Nishi",
+  "description": "Responsive student learning platform with profiles, marks, attendance, results, English & Telugu Gemini AI tutor, safe programming lab, study planner, notes, quizzes, and exam reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
